@@ -10,18 +10,17 @@ redirect_from:
 
 ## About me
 
-I'm a Research Scientist at Tencent Hunyuan in Beijing. Previously, I received my Ph.D. and B.Sc. degrees in [Computer Science and Engineering](https://cse.hkust.edu.hk/) from [The Hong Kong University of Science and Technology](https://hkust.edu.hk/) in March 2026 and July 2022, respectively. My research was supervised by Professor [Yangqiu Song](https://www.cse.ust.hk/~yqsong/) and generously supported by the [HKPFS](https://cerg1.ugc.edu.hk/hkpfs/index.html) award. I was also a visiting Ph.D. scholar at [Johns Hopkins University](https://www.jhu.edu/), where I was supervised by [Prof. Daniel Khashabi](https://danielkhashabi.com/). Before that, I completed two Applied Scientist internships at Amazon in Palo Alto, where I worked with the Stores Foundational AI team and the Customer Search Experience team under the mentorship of [Dr. Xin Liu](https://seanliu96.github.io/), [Dr. Qingyu Yin](https://scholar.google.com/citations?user=P-mBKNYAAAAJ&hl=zh-CN&inst=1381320739207392350), [Dr. Limeng Cui](https://scholar.google.com/citations?user=pfd4pUkAAAAJ&inst=1381320739207392350), and [Dr. Chen Luo](https://chen-luo.com/).
+I'm a Senior LLM Research Scientist at Tencent Hunyuan in Beijing. Previously, I received my Ph.D. and B.Sc. degrees in [Computer Science and Engineering](https://cse.hkust.edu.hk/) from [The Hong Kong University of Science and Technology](https://hkust.edu.hk/) in March 2026 and July 2022, respectively. My research was supervised by Professor [Yangqiu Song](https://www.cse.ust.hk/~yqsong/) and generously supported by the [HKPFS](https://cerg1.ugc.edu.hk/hkpfs/index.html) award. I was also a visiting Ph.D. scholar at [Johns Hopkins University](https://www.jhu.edu/), where I was supervised by [Prof. Daniel Khashabi](https://danielkhashabi.com/). Before that, I completed two Applied Scientist internships at Amazon in Palo Alto under the mentorship of [Dr. Xin Liu](https://seanliu96.github.io/), [Dr. Qingyu Yin](https://scholar.google.com/citations?user=P-mBKNYAAAAJ&hl=zh-CN&inst=1381320739207392350), [Dr. Limeng Cui](https://scholar.google.com/citations?user=pfd4pUkAAAAJ&inst=1381320739207392350), and [Dr. Chen Luo](https://chen-luo.com/).
 
-This webpage was last updated on **April 12, 2026**.
+This webpage was last updated on **June 21st, 2026**.
 
 ## Research Interest
 
-I'm mainly interested in research on large language models. My current work focuses on:
+I'm interested in playing with large language models. My current work focuses on:
 
-- **GUI/CLI Agents Post-Training**: applying RL-based post-training to agents that perceive, plan, and act in real interfaces, with an emphasis on long-horizon decision-making, interactive feedback and reward design, and reliable agentic behavior.
-- **RL-Empowered Reasoning in LLMs**: developing efficient and scalable reinforcement learning methods to improve LLM reasoning performance ([HeaPA](https://arxiv.org/pdf/2601.22448)). I am also interested in enabling **generalizable System II reasoning** in novel situations.
+- **GUI/CLI Agent Post-Training**: scaling real-world environments and tasks for simulating and training GUI/CLI agents, and applying RL-based post-training to train first-class GUI/CLI agents that perceive, plan, and act in real interfaces, with an specific focus on long-horizon agentic decision-making and reward composition design.
 
-During my Ph.D., my [thesis](https://mighty-weaver.github.io/files/Thesis.pdf) focused on exploring [_conceptualization_](https://aclanthology.org/2025.findings-emnlp.122.pdf) ([🐈](https://aclanthology.org/2023.acl-long.733.pdf), [🚗](https://aclanthology.org/2023.findings-emnlp.902.pdf), [🕯️](https://aclanthology.org/2024.acl-long.128.pdf)) and _metaphysical reasoning_ ([🪐](https://aclanthology.org/2025.acl-long.79.pdf)), with an emphasis on robustness and reliable reasoning beyond pattern matching. I also actively worked on **human behavior understanding and intention modeling** with large foundation models in e-commerce ([FolkScope](https://aclanthology.org/2023.findings-acl.76.pdf), [IntentionQA](https://aclanthology.org/2024.findings-emnlp.123.pdf), [MIND](https://aclanthology.org/2024.emnlp-main.446.pdf), [📜](https://aclanthology.org/2025.acl-long.1.pdf)) and social media ([MIKO](https://arxiv.org/pdf/2402.18169.pdf)), as well as on **scientific knowledge exploration with large language models**, studying their role in organizing, summarizing, and discovering scientific knowledge ([arXiv2Table](https://arxiv.org/pdf/2504.10284), [Science Hierarchography](https://arxiv.org/pdf/2504.13834), [ClaimCheck](https://aclanthology.org/2025.findings-emnlp.1185.pdf)).
+During my Ph.D., my [thesis](https://mighty-weaver.github.io/files/Thesis.pdf) focused on exploring [_conceptualization_](https://aclanthology.org/2025.findings-emnlp.122.pdf) ([🐈](https://aclanthology.org/2023.acl-long.733.pdf), [🚗](https://aclanthology.org/2023.findings-emnlp.902.pdf), [🕯️](https://aclanthology.org/2024.acl-long.128.pdf)) and _metaphysical reasoning_ ([🪐](https://aclanthology.org/2025.acl-long.79.pdf)), with an emphasis on robustness and reliable reasoning beyond pattern matching. During my internships, I worked on developing efficient and scalable reinforcement learning methods to improve LLM reasoning performance ([HeaPA](https://arxiv.org/pdf/2601.22448)). I also actively worked on **human behavior understanding and intention modeling** with large foundation models in e-commerce ([FolkScope](https://aclanthology.org/2023.findings-acl.76.pdf), [IntentionQA](https://aclanthology.org/2024.findings-emnlp.123.pdf), [MIND](https://aclanthology.org/2024.emnlp-main.446.pdf), [📜](https://aclanthology.org/2025.acl-long.1.pdf)) and social media ([MIKO](https://arxiv.org/pdf/2402.18169.pdf)), as well as on **scientific knowledge exploration with large language models**, studying their role in organizing, summarizing, and discovering scientific knowledge ([arXiv2Table](https://arxiv.org/pdf/2504.10284), [Science Hierarchography](https://arxiv.org/pdf/2504.13834), [ClaimCheck](https://aclanthology.org/2025.findings-emnlp.1185.pdf)).
 
 ## Employment
 **Tencent Hunyuan, Beijing, China**
@@ -45,7 +44,7 @@ During my Ph.D., my [thesis](https://mighty-weaver.github.io/files/Thesis.pdf) f
 
 **Johns Hopkins University [(JHU)](https://www.jhu.edu/)**
 
-- Visiting PhD Student at [Center for Language and Speech Processing](https://www.clsp.jhu.edu/), _Nov. 2024 - Apr. 2025_
+- Visiting PhD Scholar at [Center for Language and Speech Processing](https://www.clsp.jhu.edu/), _Nov. 2024 - Apr. 2025_
 
 ## Academic Service
 
@@ -56,6 +55,7 @@ During my Ph.D., my [thesis](https://mighty-weaver.github.io/files/Thesis.pdf) f
 
 ## Awards
 
+- HKUST RedBird Academic Excellence Award for Continuing PhD Students (2025 - 2026)
 - HKUST RedBird Academic Excellence Award for Continuing PhD Students (2024 - 2025)
 - **EMNLP 2024 Outstanding Paper Award (2024)**
 - HKUST RedBird Academic Excellence Award for Continuing PhD Students (2023 - 2024)

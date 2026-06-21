@@ -9,6 +9,8 @@ I'm falling behind on tracking all my publications. [Google Scholar](https://sch
 
 *Remark: \* indicates equal contribution.*
 
+[![Google Scholar Citations](https://img.shields.io/endpoint?style=flat-square&logo=googlescholar&url=https%3A%2F%2Fgoogle-scholar-badge.vercel.app%2Fcitations%3Fuser%3DZKgZ7jEAAAAJ)](https://scholar.google.com/citations?hl=en-US&user=ZKgZ7jEAAAAJ)
+
 ## Preprints
 - **HeaPA: Difficulty-Aware Heap Sampling and On-Policy Query Augmentation for LLM Reinforcement Learning.**\
 <span style="color:darkblue">**Weiqi Wang**</span>, Xin Liu, Binxuan Huang, Hejie Cui, Rongzhi Zhang, Changlong Yu, Shuowei Jin, Jingfeng Yang, Qingyu Yin, Zhengyang Wang, Zheng Li, Yifan Gao, Priyanka Nigam, Bing Yin, Lihong Li, Yangqiu Song.\
