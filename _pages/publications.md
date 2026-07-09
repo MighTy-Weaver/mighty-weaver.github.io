@@ -17,7 +17,7 @@ Mutian He, Tianqing Fang, <span style="color:darkblue">**Weiqi Wang**</span>, Ya
 ## Conference Proceedings
 - **HeaPA: Difficulty-Aware Heap Sampling and On-Policy Query Augmentation for LLM Reinforcement Learning.**\
 <span style="color:darkblue">**Weiqi Wang**</span>, Xin Liu, Binxuan Huang, Hejie Cui, Rongzhi Zhang, Changlong Yu, Shuowei Jin, Jingfeng Yang, Qingyu Yin, Zhengyang Wang, Zheng Li, Yifan Gao, Priyanka Nigam, Bing Yin, Lihong Li, Yangqiu Song.\
-*Proceedings of the 2026 Conference on Language Modeling {COLM-2026}*, 2026. [[pdf]](https://arxiv.org/pdf/2601.22448), [[code]](https://github.com/horizon-rl/HeaPA)
+*Proceedings of the 2026 Conference on Language Modeling (COLM-2026)*, 2026. [[pdf]](https://arxiv.org/pdf/2601.22448), [[code]](https://github.com/horizon-rl/HeaPA)
 
 - **arXiv2Table: Toward Realistic Benchmarking and Evaluation for LLM-Based Literature-Review Table Generation.**\
 <span style="color:darkblue">**Weiqi Wang**</span>, Jiefu Ou, Yangqiu Song, Benjamin Van Durme, Daniel Khashabi.\
@@ -97,7 +97,7 @@ In *Findings of the Association for Computational Linguistics: ACL 2023 (Finding
 
 - **From Papers to Panoramas: Building Hierarchies of Scientific Literature at Scale.**\
 Muhan Gao, Jash Shah, <span style="color:darkblue">**Weiqi Wang**</span>, Kuan-Hao Huang, Daniel Khashabi.\
-*Proceedings of the 2026 Conference on Language Modeling {COLM-2026}*, 2026. [[pdf]](https://arxiv.org/pdf/2504.13834), [[code]](https://github.com/JHU-CLSP/science-cartography)
+*Proceedings of the 2026 Conference on Language Modeling (COLM-2026)*, 2026. [[pdf]](https://arxiv.org/pdf/2504.13834), [[code]](https://github.com/JHU-CLSP/science-cartography)
 
 - **Revisiting Epistemic Markers in Confidence Estimation: Can Markers Accurately Reflect Large Language Models' Uncertainty?.**\
 Jiayu Liu, Qing Zong, <span style="color:darkblue">**Weiqi Wang**</span>, Yangqiu Song.\
