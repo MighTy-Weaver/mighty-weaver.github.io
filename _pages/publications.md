@@ -9,21 +9,16 @@ I'm falling behind on tracking all my publications. [Google Scholar](https://sch
 
 *Remark: \* indicates equal contribution.*
 
-## Preprints
-- **HeaPA: Difficulty-Aware Heap Sampling and On-Policy Query Augmentation for LLM Reinforcement Learning.**\
-<span style="color:darkblue">**Weiqi Wang**</span>, Xin Liu, Binxuan Huang, Hejie Cui, Rongzhi Zhang, Changlong Yu, Shuowei Jin, Jingfeng Yang, Qingyu Yin, Zhengyang Wang, Zheng Li, Yifan Gao, Priyanka Nigam, Bing Yin, Lihong Li, Yangqiu Song.\
-*Arxiv Preprint*, 2026. [[pdf]](https://arxiv.org/pdf/2601.22448), [[code]](https://github.com/horizon-rl/HeaPA)
-
-- **From Papers to Panoramas: Building Hierarchies of Scientific Literature at Scale.**\
-Muhan Gao, Jash Shah, <span style="color:darkblue">**Weiqi Wang**</span>, Kuan-Hao Huang, Daniel Khashabi.\
-*Arxiv Preprint*, 2025. [[pdf]](https://arxiv.org/pdf/2504.13834), [[code]](https://github.com/JHU-CLSP/science-cartography)
-
 ## Journals
 - **Acquiring and Modelling Abstract Commonsense Knowledge via Conceptualization.**\
 Mutian He, Tianqing Fang, <span style="color:darkblue">**Weiqi Wang**</span>, Yangqiu Song.\
 *Artificial Intelligence*, 2024. [[pdf]](https://doi.org/10.1016/j.artint.2024.104149), [[code]](https://github.com/HKUST-KnowComp/atomic-conceptualization)
 
 ## Conference Proceedings
+- **HeaPA: Difficulty-Aware Heap Sampling and On-Policy Query Augmentation for LLM Reinforcement Learning.**\
+<span style="color:darkblue">**Weiqi Wang**</span>, Xin Liu, Binxuan Huang, Hejie Cui, Rongzhi Zhang, Changlong Yu, Shuowei Jin, Jingfeng Yang, Qingyu Yin, Zhengyang Wang, Zheng Li, Yifan Gao, Priyanka Nigam, Bing Yin, Lihong Li, Yangqiu Song.\
+*Proceedings of the 2026 Conference on Language Modeling {COLM-2026}*, 2026. [[pdf]](https://arxiv.org/pdf/2601.22448), [[code]](https://github.com/horizon-rl/HeaPA)
+
 - **arXiv2Table: Toward Realistic Benchmarking and Evaluation for LLM-Based Literature-Review Table Generation.**\
 <span style="color:darkblue">**Weiqi Wang**</span>, Jiefu Ou, Yangqiu Song, Benjamin Van Durme, Daniel Khashabi.\
 In *Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL-2026)*, 2026. [[pdf]](https://arxiv.org/pdf/2504.10284), [[data]](https://github.com/JHU-CLSP/arXiv2Table)
@@ -99,6 +94,10 @@ In *Findings of the Association for Computational Linguistics: EMNLP 2023 (Findi
 - **FolkScope: Intention Knowledge Graph Construction for E-commerce Commonsense Discovery.**\
 Changlong Yu, <span style="color:darkblue">**Weiqi Wang**</span>, Xin Liu, Jiaxin Bai, Yangqiu Song, Zheng Li, Yifan Gao, Tianyu Cao, Bing Yin.\
 In *Findings of the Association for Computational Linguistics: ACL 2023 (Findings of ACL-2023)*. [[pdf]](https://aclanthology.org/2023.findings-acl.76.pdf), [[code]](https://github.com/HKUST-KnowComp/FolkScope)
+
+- **From Papers to Panoramas: Building Hierarchies of Scientific Literature at Scale.**\
+Muhan Gao, Jash Shah, <span style="color:darkblue">**Weiqi Wang**</span>, Kuan-Hao Huang, Daniel Khashabi.\
+*Proceedings of the 2026 Conference on Language Modeling {COLM-2026}*, 2026. [[pdf]](https://arxiv.org/pdf/2504.13834), [[code]](https://github.com/JHU-CLSP/science-cartography)
 
 - **Revisiting Epistemic Markers in Confidence Estimation: Can Markers Accurately Reflect Large Language Models' Uncertainty?.**\
 Jiayu Liu, Qing Zong, <span style="color:darkblue">**Weiqi Wang**</span>, Yangqiu Song.\
