@@ -12,7 +12,7 @@ redirect_from:
 
 I'm a Senior LLM Research Scientist at Tencent Hunyuan in Beijing. Previously, I received my Ph.D. and B.Sc. degrees in [Computer Science and Engineering](https://cse.hkust.edu.hk/) from [The Hong Kong University of Science and Technology](https://hkust.edu.hk/) in March 2026 and July 2022, respectively. My research was supervised by Professor [Yangqiu Song](https://www.cse.ust.hk/~yqsong/) and generously supported by the [HKPFS](https://cerg1.ugc.edu.hk/hkpfs/index.html) award. I was also a visiting Ph.D. scholar at [Johns Hopkins University](https://www.jhu.edu/), where I was supervised by [Prof. Daniel Khashabi](https://danielkhashabi.com/). Before that, I completed two Applied Scientist internships at Amazon in Palo Alto under the mentorship of [Dr. Xin Liu](https://seanliu96.github.io/), [Dr. Qingyu Yin](https://scholar.google.com/citations?user=P-mBKNYAAAAJ&hl=zh-CN&inst=1381320739207392350), [Dr. Limeng Cui](https://scholar.google.com/citations?user=pfd4pUkAAAAJ&inst=1381320739207392350), and [Dr. Chen Luo](https://chen-luo.com/).
 
-This webpage was last updated on **July 9th, 2026**.
+This webpage was last updated on **July 10th, 2026**.
 
 ## Research Interest
 

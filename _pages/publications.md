@@ -17,7 +17,7 @@ Mutian He, Tianqing Fang, <span style="color:darkblue">**Weiqi Wang**</span>, Ya
 ## Conference Proceedings
 - **HeaPA: Difficulty-Aware Heap Sampling and On-Policy Query Augmentation for LLM Reinforcement Learning.**\
 <span style="color:darkblue">**Weiqi Wang**</span>, Xin Liu, Binxuan Huang, Hejie Cui, Rongzhi Zhang, Changlong Yu, Shuowei Jin, Jingfeng Yang, Qingyu Yin, Zhengyang Wang, Zheng Li, Yifan Gao, Priyanka Nigam, Bing Yin, Lihong Li, Yangqiu Song.\
-*Proceedings of the 2026 Conference on Language Modeling (COLM-2026)*, 2026. [[pdf]](https://arxiv.org/pdf/2601.22448), [[code]](https://github.com/horizon-rl/HeaPA)
+*Proceedings of the Third Conference on Language Modeling (COLM-2026)*, 2026. [[pdf]](https://arxiv.org/pdf/2601.22448), [[code]](https://github.com/horizon-rl/HeaPA)
 
 - **arXiv2Table: Toward Realistic Benchmarking and Evaluation for LLM-Based Literature-Review Table Generation.**\
 <span style="color:darkblue">**Weiqi Wang**</span>, Jiefu Ou, Yangqiu Song, Benjamin Van Durme, Daniel Khashabi.\
@@ -51,10 +51,6 @@ In *Proceedings of the 61st Annual Meeting of the Association for Computational 
 Yuqi Yang\*, <span style="color:darkblue">**Weiqi Wang**</span>\*, Baixuan Xu, Wei Fan, Qing Zong, Chunkit Chan, Zheye Deng, Xin Liu, Yifan Gao, Changlong Yu, Chen Luo, Yang Li, Zheng Li, Qingyu Yin, Bing Yin, Yangqiu Song.\
 In *Findings of the Association for Computational Linguistics: ACL 2026 (Findings of ACL-2026)*, 2026. [[pdf]](https://arxiv.org/pdf/2507.20185)
 
-- **InferenceDynamics: Efficient Routing Across LLMs through Structured Capability and Knowledge Profiling.**\
-Haochen Shi\*, Tianshi Zheng\*, <span style="color:darkblue">**Weiqi Wang**</span>\*, Baixuan Xu, Chunyang Li, Chunkit Chan, Tao Fan, Yangqiu Song, Qiang Yang.\
-In *Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL-2026)*, 2026. [[pdf]](https://arxiv.org/pdf/2505.16303)
-
 - **IntentionQA: A Benchmark for Evaluating Purchase Intention Comprehension Abilities of Language Models in E-commerce.**\
 Wenxuan Ding\*, <span style="color:darkblue">**Weiqi Wang**</span>\*, Sze Heng Douglas Kwok, Minghao Liu, Tianqing Fang, Jiaxin Bai, Xin Liu, Changlong Yu, Zheng Li, Chen Luo, Qingyu Yin, Bing Yin, Junxian He, Yangqiu Song.\
 In *Findings of the Association for Computational Linguistics: EMNLP 2024 (Findings of EMNLP-2024)*. [[pdf]](https://aclanthology.org/2024.findings-emnlp.123.pdf), [[code]](https://github.com/HKUST-KnowComp/IntentionQA)
@@ -78,6 +74,10 @@ In *Proceedings of the 2021 Conference on Empirical Methods in Natural Language 
 - **ConKE: Conceptualization-Augmented Knowledge Editing in Large Language Models for Commonsense Reasoning.**\
 Liyu Zhang\*, <span style="color:darkblue">**Weiqi Wang**</span>\*, Tianqing Fang, Yangqiu Song.\
 In *Findings of the Association for Computational Linguistics: ACL 2025 (Findings of ACL-2025)*, 2025. [[pdf]](https://aclanthology.org/2025.findings-acl.35.pdf), [[code]](https://github.com/HKUST-KnowComp/ConKE)
+
+- **InferenceDynamics: Efficient Routing Across LLMs through Structured Capability and Knowledge Profiling.**\
+Haochen Shi\*, Tianshi Zheng\*, <span style="color:darkblue">**Weiqi Wang**</span>\*, Baixuan Xu, Chunyang Li, Chunkit Chan, Tao Fan, Yangqiu Song, Qiang Yang.\
+In *Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL-2026)*, 2026. [[pdf]](https://arxiv.org/pdf/2505.16303)
 
 - **GoldCoin: Grounding Large Language Models in Privacy Laws via Contextual Integrity Theory.**\
 Wei Fan, Haoran Li, Zheye Deng, <span style="color:darkblue">**Weiqi Wang**</span>, Yangqiu Song.\
