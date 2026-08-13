@@ -26,6 +26,7 @@ I use this webpage to keep track of some non-academic experiences/achievements.
 
 ### Hobbies
 
-- I am an avid fan of FPS games, such as CS-2, Call of Duty, and Battlefield. Additionally, I enjoy playing sports games such as NBA2K and FIFA, as well as mobile games such as Honor of Kings. My passion for gaming has led me to achieve notable accomplishments, including ranking in the top 50 of CrossFire Ranking China in 2018 and currently holding the rank of global elite player in CS:GO.
+- I am an avid fan of FPS games, such as CS2, Call of Duty, and Battlefield. I also enjoy sports games such as NBA 2K and FIFA, as well as mobile games such as Honor of Kings. My passion for gaming has led me to achieve notable accomplishments, including ranking among the top 50 players in CrossFire China in 2018 and reaching Global Elite in CS. 
+- Now that I am not quite as young as I used to be LOL, I have also developed a growing appreciation for simulation and strategy games, particularly Cities: Skylines II and the Total War series.
 
 ![Travis](https://steam-stat.vercel.app/api?profileName=mighty-weaver)

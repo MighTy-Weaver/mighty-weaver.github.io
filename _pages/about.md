@@ -18,7 +18,7 @@ This webpage was last updated on **August 5th, 2026**.
 
 I'm interested in playing with large language models. My current work focuses on:
 
-- **GUI Agent Post-Training**: scaling real-world environments and task suites for simulating and training GUI agents, and applying RL-based post-training to build strong GUI agents that perceive, plan, and act in real interfaces, with a specific focus on long-horizon agentic decision-making, (process-)reward composition, and multi-teacher OPD.
+- **GUI Agent Post-Training**: scaling **real-world environments and task suites** for simulating and training GUI agents, and applying **RL-based post-training** to build strong GUI agents that **perceive, plan, and act in real interfaces**, with a specific focus on **long-horizon agentic decision-making** and **multi-teacher OPD for domain adaptation and consolidation of specialized models into a unified policy**.
 
 During my Ph.D., my [thesis](https://mighty-weaver.github.io/files/Thesis.pdf) focused on exploring [_conceptualization_](https://aclanthology.org/2025.findings-emnlp.122.pdf) ([🐈](https://aclanthology.org/2023.acl-long.733.pdf), [🚗](https://aclanthology.org/2023.findings-emnlp.902.pdf), [🕯️](https://aclanthology.org/2024.acl-long.128.pdf)) and _metaphysical reasoning_ ([🪐](https://aclanthology.org/2025.acl-long.79.pdf)), with an emphasis on robustness and reliable reasoning beyond pattern matching. During my internships, I worked on developing efficient and scalable reinforcement learning methods to improve LLM reasoning performance ([HeaPA](https://arxiv.org/pdf/2601.22448)) and human behavior understanding and intention modeling in e-commerce ([FolkScope](https://aclanthology.org/2023.findings-acl.76.pdf), [IntentionQA](https://aclanthology.org/2024.findings-emnlp.123.pdf), [MIND](https://aclanthology.org/2024.emnlp-main.446.pdf), [📜](https://aclanthology.org/2025.acl-long.1.pdf)) and social media ([MIKO](https://arxiv.org/pdf/2402.18169.pdf)). At JHU, I focused on scientific knowledge exploration with LLMs, studying their role in organizing, summarizing, and discovering scientific knowledge ([arXiv2Table](https://arxiv.org/pdf/2504.10284), [Science Hierarchography](https://arxiv.org/pdf/2504.13834), [ClaimCheck](https://aclanthology.org/2025.findings-emnlp.1185.pdf)).
 
@@ -48,8 +48,8 @@ During my Ph.D., my [thesis](https://mighty-weaver.github.io/files/Thesis.pdf) f
 
 ## Academic Service
 
-- **Area Chair:** ACL Rolling Review, ACL, EMNLP, COLING, NAACL, COLM, ICML, AAAI
-- **Conference Reviewer:** ACL Rolling Review, EACL, NAACL, EMNLP, ACL, KDD, NeurIPS, NeurIPS-DB, ICLR, AACL
+- **Area Chair:** ACL Rolling Review, ACL, EMNLP, COLING, NAACL, EACL, AACL, COLM, ICML, AAAI
+- **Conference Reviewer:** KDD, NeurIPS, NeurIPS-DB, ICLR
 - **Conference Volunteer:** IJCAI
 
 ## Awards
