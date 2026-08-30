@@ -9,6 +9,11 @@ I'm falling behind on tracking all my publications. [Google Scholar](https://sch
 
 *Remark: \* indicates equal contribution.*
 
+## Technical Reports
+- **UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations.**\
+<span style="color:darkblue">**Core Contributor**</span>.\
+*Technical Report*, 2026. [[pdf]](https://arxiv.org/pdf/2608.15930)
+
 ## Journals
 - **Acquiring and Modelling Abstract Commonsense Knowledge via Conceptualization.**\
 Mutian He, Tianqing Fang, <span style="color:darkblue">**Weiqi Wang**</span>, Yangqiu Song.\
